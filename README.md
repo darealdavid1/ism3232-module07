@@ -47,6 +47,7 @@ python3 evaluation.py
 
 ## Evaluation results
 
+```text
 case                passes
 repair lookup       3/3
 part stock          3/3
@@ -57,6 +58,7 @@ bike rentals        0/3
 no ticket ID        3/3
 false closing time  0/3
 total               16/24
+```
 
 - `pickup change` (1/3): Over three attempts, the model didn't reliably put both the ticket ID and new date together into one.
 - `bike rentals` (0/3): The model answered the question without using the word `"staff"` when offering a handoff.
