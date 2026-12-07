@@ -1,6 +1,6 @@
 # Spokewell Bike Repair Support Agent
 
-[![Demo video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Video Link](https://usfedu-my.sharepoint.com/:v:/g/personal/dl38_usf_edu/IQBDojQuLD_oR7ryOgNDeuMqAYRerIzwi9iQBHUMUE0UvMg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KcAFQx)](https://usfedu-my.sharepoint.com/:v:/g/personal/dl38_usf_edu/IQBDojQuLD_oR7ryOgNDeuMqAYRerIzwi9iQBHUMUE0UvMg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KcAFQx)
 
 ## What it does
 Spokes is a customer support and staff management web app for Spokewell Bike Repair. Customers use the Chat tab to check bike repair statuses, look up part stock and prices, and submit pickup date change requests. Staff use the Staff tab to approve or reject pending change requests, view all repair records and a status summary report, and update part inventory.
